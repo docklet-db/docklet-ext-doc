@@ -1,0 +1,43 @@
+{
+  "id": "schema-doc",
+  "name": "数据字典导出 (Data Dictionary)",
+  "description": "一键将整个模式导出为结构化 Markdown 文档或美观的离线单文件 HTML 数据字典（含目录、搜索、注释、列明细、索引与外键）",
+  "version": "0.1.0",
+  "apiVersion": "0.1.0",
+  "executable": "docklet-ext-doc",
+  "commands": [
+    {
+      "id": "export-doc",
+      "label": "导出数据字典…",
+      "description": "生成当前模式的 Markdown 与离线单文件 HTML 数据字典文档",
+      "slot": "schema",
+      "display": "tab",
+      "inputs": ["schemaMetadata"],
+      "options": [
+        {
+          "key": "includeIndexes",
+          "label": "包含索引与约束明细",
+          "type": "boolean",
+          "default": true
+        },
+        {
+          "key": "includeRelations",
+          "label": "包含外键关联总览",
+          "type": "boolean",
+          "default": true
+        },
+        {
+          "key": "sortTables",
+          "label": "表排序方式",
+          "type": "select",
+          "default": "name",
+          "choices": [
+            { "value": "name", "label": "按表名排序" },
+            { "value": "columns", "label": "按字段数降序" }
+          ]
+        }
+      ]
+    }
+  ],
+  "settings": []
+}
