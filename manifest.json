@@ -2,7 +2,7 @@
   "id": "schema-doc",
   "name": "数据字典导出 (Data Dictionary)",
   "description": "一键将整个模式导出为结构化 Markdown 文档或美观的离线单文件 HTML 数据字典（含目录、搜索、注释、列明细、索引与外键）",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "apiVersion": "0.1.0",
   "executable": "docklet-ext-doc",
   "commands": [
